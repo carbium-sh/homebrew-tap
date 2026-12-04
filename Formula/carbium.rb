@@ -1,7 +1,7 @@
 class Carbium < Formula
   desc "Command-line tool for Carbium's Solana RPC, DAS, swap, DCA and token services"
   homepage "https://github.com/carbium-sh/carbium-js/tree/main/packages/cli#readme"
-  version "0.1.4"
+  version "0.1.5"
   license "MIT"
 
   livecheck do
@@ -12,23 +12,23 @@ class Carbium < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/carbium-sh/carbium-js/releases/download/cli-v0.1.4/carbium-darwin-arm64"
-      sha256 "63b2795a0cdc64b4fdf129bbf42b07ee3fb324157c423e0f9c3d2095d024c0ce"
+      url "https://github.com/carbium-sh/carbium-js/releases/download/cli-v0.1.5/carbium-darwin-arm64"
+      sha256 "26cb28f2f9dc77145f5f39fe279e934fd6d877f8115cd1006b7dc11107cf6df8"
     end
     on_intel do
-      url "https://github.com/carbium-sh/carbium-js/releases/download/cli-v0.1.4/carbium-darwin-x64"
-      sha256 "fb65a3284dda1fdd0cdb88f6abe8d9ba57fbb9f60cff39bf5374c9a7f2eb6f37"
+      url "https://github.com/carbium-sh/carbium-js/releases/download/cli-v0.1.5/carbium-darwin-x64"
+      sha256 "39dc5cb5faa92d0a539579dabc0e5d8ebd55694afedbdc15dda21b7e3f401d9c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/carbium-sh/carbium-js/releases/download/cli-v0.1.4/carbium-linux-arm64"
-      sha256 "9c77c801101514ef71c87beb4dec33a47fd3086410e1e5bdad31cdb089d15428"
+      url "https://github.com/carbium-sh/carbium-js/releases/download/cli-v0.1.5/carbium-linux-arm64"
+      sha256 "6596341595aaff4ecb1d09d36280f2a470e4a9d4c4473dda46e6d62200defa82"
     end
     on_intel do
-      url "https://github.com/carbium-sh/carbium-js/releases/download/cli-v0.1.4/carbium-linux-x64"
-      sha256 "2c650cdbca3e505e2412253c30a4b5fa97b4abbf7736bd07516e4d28cc42edaf"
+      url "https://github.com/carbium-sh/carbium-js/releases/download/cli-v0.1.5/carbium-linux-x64"
+      sha256 "c138d7723cb0fdde319ffae9a3b84358e2642957a869e7fe6143558eca043c32"
     end
   end
 
