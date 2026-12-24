@@ -2,6 +2,8 @@
 
 Installs `carbium`, the command line for Carbium's Solana services, on macOS and Linux (x64 and arm64).
 
+Get a free key at [carbium.sh](https://carbium.sh). [API docs](https://carbium.sh/docs) | [SDKs and tools](https://carbium.sh/sdk) | [Plans](https://carbium.sh/pricing.md)
+
 ```sh
 brew install carbium-sh/tap/carbium
 carbium --version
